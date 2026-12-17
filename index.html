@@ -21,7 +21,7 @@
         <p id="login-error" class="text-sm text-red-400 text-center"></p>
     </div>
     <script>
-        const API_BASE_URL = 'https://afriad-central-backend.onrender.com';
+        const API_BASE_URL = location.hostname.endsWith('.vercel.app') ? '' : 'https://afriad-central-backend.onrender.com';
 
         async function handleLogin(event) {
             event.preventDefault();
